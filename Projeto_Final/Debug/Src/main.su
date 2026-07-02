@@ -1,0 +1,12 @@
+../Src/main.c:98:6:str_cpy	16	static
+../Src/main.c:103:6:str_cat	16	static
+../Src/main.c:109:6:itoa_custom	40	static
+../Src/main.c:121:6:delay_ms	16	static
+../Src/main.c:143:10:adc_para_porcentagem	32	static
+../Src/main.c:158:6:Buzzer_BeepsRapidos	16	static
+../Src/main.c:167:6:Buzzer_AlarmeLongo	8	static
+../Src/main.c:174:6:I2C_ResetHardware	4	static
+../Src/main.c:180:6:I2C_WRITE_CMD	24	static
+../Src/main.c:195:6:OLED_LimparLinha	24	static
+../Src/main.c:215:6:OLED_PrintCentralizado	32	static
+../Src/main.c:255:5:main	72	static
